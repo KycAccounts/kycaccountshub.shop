@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Verified accounts hub illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3e9fb"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbe4fb"/>
+    </linearGradient>
+    <linearGradient id="royal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b50c8"/>
+      <stop offset="1" stop-color="#1c2f6e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2c96b"/>
+      <stop offset="1" stop-color="#e0a83c"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#2b50c8" stroke-width="1" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <!-- orbit rings -->
+  <g fill="none" stroke="#2b50c8">
+    <circle cx="600" cy="400" r="150" stroke-width="2" opacity="0.22"/>
+    <circle cx="600" cy="400" r="235" stroke-width="2" stroke-dasharray="8 10" opacity="0.28"/>
+    <circle cx="600" cy="400" r="320" stroke-width="1.5" opacity="0.14"/>
+  </g>
+  <circle cx="600" cy="400" r="235" fill="none" stroke="#e0a83c" stroke-width="3" stroke-dasharray="60 1417" stroke-linecap="round" opacity="0.9" transform="rotate(-30 600 400)"/>
+  <!-- connectors -->
+  <g stroke="#2b50c8" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <line x1="600" y1="400" x2="300" y2="215"/>
+    <line x1="600" y1="400" x2="905" y2="215"/>
+    <line x1="600" y1="400" x2="600" y2="620"/>
+    <line x1="600" y1="400" x2="285" y2="580"/>
+    <line x1="600" y1="400" x2="915" y2="580"/>
+  </g>
+  <!-- central hub shield -->
+  <g>
+    <circle cx="600" cy="400" r="118" fill="#ffffff"/>
+    <circle cx="600" cy="400" r="118" fill="none" stroke="#2b50c8" stroke-width="3" opacity="0.25"/>
+    <path d="M600 310l62 24v52c0 46-26 76-62 94-36-18-62-48-62-94v-52z" fill="url(#royal)"/>
+    <path d="M600 328l46 18v40c0 34-19 57-46 71-27-14-46-37-46-71v-40z" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.35"/>
+    <path d="M576 394l17 17 34-38" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="600" cy="400" r="132" fill="none" stroke="#e0a83c" stroke-width="2" stroke-dasharray="4 8" opacity="0.8"/>
+  </g>
+  <!-- VERIFIED badge -->
+  <g>
+    <rect x="512" y="518" width="176" height="42" rx="21" fill="url(#gold)"/>
+    <circle cx="540" cy="539" r="11" fill="#1c2f6e"/>
+    <path d="M535 539l3.5 3.5 6-6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="560" y="545" font-family="Outfit, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#1c2f6e">VERIFIED</text>
+  </g>
+  <!-- bank card top-left -->
+  <g>
+    <rect x="150" y="140" width="300" height="170" rx="22" fill="#ffffff" stroke="#c9d6f7" stroke-width="2"/>
+    <rect x="150" y="140" width="300" height="52" rx="22" fill="url(#royal)"/>
+    <rect x="150" y="170" width="300" height="22" fill="url(#royal)"/>
+    <path d="M185 180h70l-35-16z" fill="#ffffff" opacity="0.95"/>
+    <rect x="192" y="180" width="8" height="16" fill="#ffffff"/><rect x="208" y="180" width="8" height="16" fill="#ffffff"/><rect x="224" y="180" width="8" height="16" fill="#ffffff"/><rect x="240" y="180" width="8" height="16" fill="#ffffff"/>
+    <rect x="178" y="220" width="120" height="12" rx="6" fill="#e3e9fb"/>
+    <rect x="178" y="244" width="190" height="12" rx="6" fill="#e3e9fb"/>
+    <rect x="178" y="268" width="80" height="12" rx="6" fill="#e3e9fb"/>
+    <circle cx="404" cy="266" r="24" fill="#2b50c8"/>
+    <path d="M393 266l8 8 15-17" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- exchange chart card top-right -->
+  <g>
+    <rect x="750" y="140" width="300" height="170" rx="22" fill="#ffffff" stroke="#c9d6f7" stroke-width="2"/>
+    <rect x="778" y="168" width="90" height="12" rx="6" fill="#e3e9fb"/>
+    <rect x="778" y="190" width="55" height="10" rx="5" fill="#e3e9fb"/>
+    <polyline points="782,272 830,238 868,252 912,208 960,224 1010,182" fill="none" stroke="#2b50c8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="782,272 830,238 868,252 912,208 960,224 1010,182 1010,282 782,282" fill="#2b50c8" opacity="0.10" stroke="none"/>
+    <g fill="#e0a83c"><rect x="800" y="252" width="10" height="28" rx="3"/><rect x="850" y="242" width="10" height="38" rx="3"/><rect x="900" y="230" width="10" height="50" rx="3"/><rect x="950" y="214" width="10" height="66" rx="3"/></g>
+    <circle cx="1010" cy="182" r="9" fill="#ffffff" stroke="#2b50c8" stroke-width="4"/>
+  </g>
+  <!-- globe card bottom-left -->
+  <g>
+    <rect x="140" y="500" width="290" height="165" rx="22" fill="#1c2f6e"/>
+    <circle cx="225" cy="582" r="52" fill="none" stroke="#e3e9fb" stroke-width="4"/>
+    <ellipse cx="225" cy="582" rx="24" ry="52" fill="none" stroke="#e3e9fb" stroke-width="3"/>
+    <path d="M173 582h104M182 552h86M182 612h86" stroke="#e3e9fb" stroke-width="3" fill="none"/>
+    <rect x="300" y="538" width="100" height="11" rx="5.5" fill="#ffffff" opacity="0.85"/>
+    <rect x="300" y="562" width="78" height="11" rx="5.5" fill="#ffffff" opacity="0.55"/>
+    <rect x="300" y="586" width="92" height="11" rx="5.5" fill="#ffffff" opacity="0.55"/>
+    <circle cx="392" cy="622" r="17" fill="url(#gold)"/>
+    <path d="M384 622l6 6 11-12" fill="none" stroke="#1c2f6e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- gateway card bottom-right -->
+  <g>
+    <rect x="770" y="500" width="290" height="165" rx="22" fill="#ffffff" stroke="#c9d6f7" stroke-width="2"/>
+    <rect x="798" y="530" width="150" height="92" rx="14" fill="url(#royal)"/>
+    <rect x="798" y="552" width="150" height="16" fill="#1c2f6e" opacity="0.55"/>
+    <rect x="814" y="584" width="34" height="22" rx="5" fill="#e0a83c"/>
+    <rect x="860" y="592" width="66" height="8" rx="4" fill="#ffffff" opacity="0.8"/>
+    <path d="M972 540l34 34-34 34" fill="none" stroke="#2b50c8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1030" cy="540" r="16" fill="#2b50c8"/>
+    <path d="M1023 540l5 5 10-11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="798" y="634" width="120" height="10" rx="5" fill="#e3e9fb"/>
+  </g>
+  <!-- bottom center mini card -->
+  <g>
+    <rect x="500" y="610" width="200" height="86" rx="18" fill="#ffffff" stroke="#c9d6f7" stroke-width="2"/>
+    <circle cx="538" cy="653" r="20" fill="#e3e9fb"/>
+    <circle cx="538" cy="646" r="7" fill="#2b50c8"/>
+    <path d="M526 664c2-8 22-8 24 0" fill="#2b50c8"/>
+    <rect x="570" y="640" width="96" height="10" rx="5" fill="#e3e9fb"/>
+    <rect x="570" y="660" width="64" height="10" rx="5" fill="#e3e9fb"/>
+  </g>
+  <!-- orbit dots -->
+  <g fill="#2b50c8"><circle cx="450" cy="215" r="8"/><circle cx="750" cy="215" r="8"/><circle cx="285" cy="580" r="7"/><circle cx="915" cy="580" r="7"/></g>
+  <g fill="#e0a83c"><circle cx="600" cy="165" r="7"/><circle cx="365" cy="400" r="6"/><circle cx="835" cy="400" r="6"/></g>
+</svg>
